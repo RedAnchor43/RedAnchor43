@@ -1,16 +1,29 @@
-## Hi there 👋
+# Morning, I'm RedAnchor43 🧪
 
-<!--
-**RedAnchor43/RedAnchor43** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst · native Norwegian, fluent Ukrainian
 
-Here are some ideas to get you started:
+I'm a data analyst. Less talk, more commits. Writing from Hanoi.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Toolbox
+
+- Dart
+- Julia
+- Ruby
+- Perl
+- Go
+- OCaml
+- Python
+
+## Away from the keyboard
+
+- Loves violin and jazz
+- Always up for a good book recommendation
+
+## Fun fact
+
+- ⚡ My first program was a calculator in BASIC.
+
+## Things I'm into
+
+- testing
+- CLI design
